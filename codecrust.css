@@ -1,0 +1,225 @@
+.Nav nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F39C12;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.Nav h1 {
+    display: flex;
+    align-items: center;
+    font-size: xx-large;
+}
+.Nav img {
+    width: 100px;
+}
+.nav-right {
+    color: aliceblue;
+    display: flex;
+    justify-content: flex-end;
+    width: 1150px;
+    align-items: center;
+    gap: 10px;
+    margin-right: 25px;
+}
+.nav-right a {
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+.nav-right a:hover{
+    color: black;
+    
+}
+section {
+    padding-top: 75px;
+      
+}
+.pizza-main {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background: #D68910;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgb(0,0,0,0.08);
+    padding: 24px;
+    min-width: 350px;
+    max-width: 400px;
+    margin:16px;
+}
+.pizza-main:hover {
+  background-color: #d84315;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pizza-img img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.pizza-content {
+    flex: 1;
+}
+
+.pizza-content h3{
+    margin-top: 0;
+}
+
+.order {
+  background-color: #F39C12;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order:hover {
+  background-color: #D68910; /* Slightly darker for hover */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pizza-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 32px;
+    padding: 40px 0;
+}
+.cart{
+    background-color: burlywood;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease,box-shadow 0.3s ease;
+
+}
+.cart:hover{
+    background-color: #dda852;
+}
+.intro {
+  background-color: #fff8f0; /* soft creamy base */
+  border: 2px dashed #ff7043; /* spicy orange border */
+  padding: 20px;
+  border-radius: 12px;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  color: #4e342e; /* rich brown for text */
+  font-size: 1.2rem;
+  line-height: 1.6;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 700px;
+  margin: 30px auto;
+  text-align: center;
+}
+.intro strong {
+  color: #d84315;
+  font-size: 1.4rem;
+}
+.padding {
+    padding: 100px;
+}
+.footer {
+    margin-top: 150px;
+    width: 100%;
+    padding: 100px 15%;
+    background:#333;
+    color: #efefef;
+    display: flex;
+}
+.footer div{
+    text-align: center;
+}
+.column2 {
+    flex-grow: 2;
+}
+.footer div h3{
+    font-weight: 300;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+form input{
+    width: 400px;
+    height: 45px;
+    border-radius: 4px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    outline: none;
+    border: none;
+}
+form button{
+    background: transparent;
+    border: 2px solid #fff;
+    color:#fff;
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.top-reviews {
+  background: #fffbe6;
+  padding: 32px 0 16px 0;
+  text-align: center;
+}
+
+.top-reviews h2 {
+  color:black;
+  margin-bottom: 24px;
+  font-size: 2rem;
+}
+
+.reviews-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 18px 24px;
+  max-width: 320px;
+  font-size: 1.05rem;
+  color: #333;
+}
+.review-card:hover{
+  padding:19px 25px ;
+}
+
+.review-card span {
+  display: block;
+  margin-top: 12px;
+  color: #F39C12;
+  font-weight: bold;
+  font-size: 1rem;
+}
+@media (max-width: 600px) {
+  .nav-right{
+    flex-direction: column;
+    position: static;
+  }
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    padding:50% 5px;
+    max-width: 600px;
+  }
+
+  
+}
